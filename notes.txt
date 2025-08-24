@@ -1,0 +1,55 @@
+ctrl +f to search in any file in windows 
+
+system versioning is the process of adding the checkpoints in the code so to check it while getting an error - that's what git does
+
+difference between the git and github :-
+Git = Tumhare local computer pe code ka version control system; har change track karta hai, commits banata hai, aur tumhe history me wapas le ja sakta hai.
+
+GitHub = Online platform jo Git repositories ko cloud me store karta hai, taaki tum apna code share karo, backup rakho, aur team ke saath collaborate kar sako.
+
+git status -- tells which folder are tracked by the git 
+git init -- it is a command which intialise the git -- tracks one time per project
+.git - it is a hidden folder that tracks the folder and sub folder 
+git add file_name - git is intialize in the given file name or git add . by this we include the git in all the files
+git commit -- if we only do it like this then we will have to write the commit msg in the file of git named (commit_editmsg)
+cmd - git log --oneline -- ye har commit ka short summary ek line mai deta hai ith the info - commit id + msg
+
+.gitignore -- it is a type of file in which we mention the file name in which we want git to not monitor anything or we say it is the file which git does not track - if there is a folder write like folder/folder_name and if there is a file then just write onlky file_name
+gitignore generator -- tells that whta are the files which should be in the gitignore file 
+
+
+cmd to create a fodler in the current dirctory :: mkdir file_name
+cmd to check the file in the current folder :: ls
+
+
+
+GIT INTERNAL WORKING AND CONFIGS ::  SETTING UP THE GIT 
+
+1. how doe sgit know about email and name and the code editor?
+configuration file has the information about the software working -- that how the software will work eg - package.json in node js
+
+git config ek baar set karne ke baad global ya repository level pe save ho jata hai, har commit me fir se likhne ki zarurat nahi hai.
+cmd for this is - git config --global user.name "rounti singh"
+                  git config --global user.email "rounit...."
+
+by deafult git chooses the vim code editor as it is based on linux to change the code editor the cmd is 
+        when installed new vs code do - ctrl + shift + p (open command palate) - type code and enter
+        cmd - git config --global core.editor "code --wait"
+
+Now as i am setting up the config of the gi tand want to see the where ad what data is stored we will do --
+cmd - git config --list
+
+When we commit a hash is generated depending on the parent except the fisrt one so everytime we commit based on the parent info a hash is generated so that we can track the previuos updates 
+
+
+Directory = Tumhare computer ka folder (jisme files hoti hain).
+
+Branch = Git ka pointer jo batata hai ki tum kaunse version (line of development) pe ho.
+
+
+
+
+GIT MERGE AND GIT CONFLICTS :: GIT BRANCHES 
+
+
+
